@@ -1,0 +1,82 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #E9E3DF;
+    color: #FF7A30;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 900px;
+    padding: 2rem;
+    background-color: #FF7A30;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.error-text {
+    font-size: 8rem;
+    font-weight: bold;
+    margin: 0;
+    color: #000000; /* Tomato red for emphasis */
+    text-shadow: 2px 2px 5px rgba(82, 59, 59, 0.1);
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    margin-top: -10px;
+    color: #273F4F;
+}
+
+.prompt {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    color: #273F4F;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+.controls button, .controls input[type="color"] {
+    cursor: pointer;
+    border: 1px solid #ccc;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    background-color: #ffffff;
+    transition: all 0.2s ease-in-out;
+}
+
+.controls button:hover {
+    background-color: #e9e9e9;
+}
+
+.controls button.active {
+    background-color: #333;
+    color: #fff;
+    border-color: #333;
+}
+
+#drawingCanvas {
+    background-color: #fefefe;
+    border: 2px solid #ddd;
+    border-radius: 50px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+    cursor: crosshair;
+    touch-action: none; /* Important for mobile devices to prevent scrolling while drawing */
+}
+
+.brush-size {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}

@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 error - Not Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="error-text">404</h1>
+        <p class="subtitle">Oops! It seems you've stumbled upon an empty canvas.</p>
+        <p class="prompt">Feel free to draw something to make it feel a little less lonely.</p>
+
+        <div class="controls">
+            <div class="color-picker">
+                <label for="color">Color:</label>
+                <input type="color" id="color" value="#000000">
+            </div>
+
+            <div class="brush-size">
+                <label for="brush-size">Size:</label>
+                <input type="range" id="brush-size" min="1" max="50" value="5">
+                <span id="brush-size-value">5</span>
+            </div>
+            
+            <div class="tools">
+                <button id="brush-btn" class="active">Brush</button>
+                <button id="eraser-btn">Eraser</button>
+            </div>
+
+            <button id="clear-btn">Clear</button>
+        </div>
+
+        <canvas id="drawingCanvas"></canvas>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
